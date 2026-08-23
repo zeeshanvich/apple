@@ -1,0 +1,1001 @@
+/* ================================
+   RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Display",
+        "SF Pro Text",
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    background: #f5f5f7;
+    color: #1d1d1f;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+    height: 48px;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 999;
+
+    background: rgba(250, 250, 252, 0.92);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-container {
+    max-width: 1100px;
+
+    height: 100%;
+
+    margin: auto;
+
+    padding: 0 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 22px;
+
+    font-size: 12px;
+}
+
+.nav-container > a {
+    transition: opacity 0.2s ease;
+}
+
+.nav-container > a:hover {
+    opacity: 0.5;
+}
+
+
+/* Apple logo */
+
+.apple-logo img {
+    width: 18px;
+    height: 18px;
+
+    object-fit: contain;
+
+    filter: brightness(0);
+}
+
+
+/* Navbar buttons */
+
+.nav-icon {
+    border: none;
+
+    background: transparent;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    color: #1d1d1f;
+}
+
+
+/* ================================
+   OFFER BAR
+================================ */
+
+.offer-bar {
+    background: white;
+
+    text-align: center;
+
+    padding: 14px 20px;
+
+    font-size: 14px;
+}
+
+.offer-bar a {
+    color: #06c;
+
+    margin-left: 5px;
+}
+
+
+/* ================================
+   GENERAL HERO
+================================ */
+
+.hero {
+    min-height: 680px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 10;
+
+    padding-top: 65px;
+}
+
+.hero h1 {
+    font-size: 64px;
+
+    line-height: 1.05;
+
+    letter-spacing: -3px;
+
+    font-weight: 700;
+}
+
+.hero h2 {
+    font-size: 52px;
+
+    line-height: 1.05;
+
+    letter-spacing: -2.5px;
+
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 27px;
+
+    margin-top: 12px;
+
+    letter-spacing: -0.5px;
+}
+
+.white-text {
+    color: white;
+}
+
+
+/* ================================
+   HERO LINKS
+================================ */
+
+.hero-links {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 22px;
+
+    font-size: 19px;
+}
+
+.hero-links a {
+    color: #06c;
+}
+
+.white-text .hero-links a {
+    color: #2997ff;
+}
+
+
+/* ================================
+   IPHONE
+================================ */
+
+.iphone-section {
+    min-height: 720px;
+
+    background: #f5f5f7;
+}
+
+.iphone-image {
+    position: absolute;
+
+    width: min(720px, 78vw);
+
+    height: auto;
+
+    bottom: 0;
+
+    object-fit: contain;
+
+    mix-blend-mode: multiply;
+}
+
+
+/* ================================
+   MACBOOK AIR
+================================ */
+
+.mac-section {
+    background: #f6f6f6;
+}
+
+.mac-art {
+    position: absolute;
+
+    bottom: -25px;
+
+    width: 720px;
+
+    height: 420px;
+}
+
+.mac-screen {
+    position: absolute;
+
+    left: 90px;
+
+    top: 0;
+
+    width: 540px;
+
+    height: 340px;
+
+    border-radius: 22px 22px 8px 8px;
+
+    background: #111;
+
+    border: 10px solid #555;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 50px #999;
+}
+
+.mac-wallpaper {
+    width: 100%;
+    height: 100%;
+
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            #82a9ff,
+            #18325f 35%,
+            #05070b 75%
+        );
+}
+
+.mac-base {
+    position: absolute;
+
+    left: 40px;
+
+    bottom: 10px;
+
+    width: 640px;
+
+    height: 50px;
+
+    background: linear-gradient(
+        #c8ccd0,
+        #70757a
+    );
+
+    border-radius: 0 0 22px 22px;
+
+    clip-path: polygon(
+        7% 0,
+        93% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+
+/* ================================
+   IPAD
+================================ */
+
+.ipad-section {
+    background: white;
+}
+
+.ipad-art {
+    position: absolute;
+
+    bottom: -60px;
+
+    width: 540px;
+
+    height: 430px;
+
+    transform: rotate(-4deg);
+}
+
+.ipad-screen {
+    width: 430px;
+
+    height: 330px;
+
+    margin: auto;
+
+    border: 13px solid #444;
+
+    border-radius: 32px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0a6cff,
+            #d8e8ff 55%,
+            #ff8fc1
+        );
+
+    box-shadow: 0 20px 60px #aaa;
+}
+
+
+/* ================================
+   MACBOOK PRO
+================================ */
+
+.macbook-pro {
+    min-height: 700px;
+
+    background: #000;
+}
+
+.pro-mac {
+    position: absolute;
+
+    bottom: -20px;
+
+    width: 650px;
+
+    height: 390px;
+}
+
+.pro-screen {
+    width: 560px;
+
+    height: 350px;
+
+    margin: auto;
+
+    border: 9px solid #444;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #080808,
+            #232323
+        );
+
+    color: white;
+
+    font-size: 72px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: 0 25px 70px #000;
+}
+
+.pro-base {
+    width: 650px;
+
+    height: 45px;
+
+    background:
+        linear-gradient(
+            #777,
+            #292929
+        );
+
+    border-radius: 0 0 35px 35px;
+
+    clip-path: polygon(
+        7% 0,
+        93% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+
+/* ================================
+   APPLE WATCH
+================================ */
+
+.watch-section {
+    background: #f7f7f7;
+}
+
+.watch-art {
+    position: absolute;
+
+    bottom: -45px;
+
+    width: 300px;
+
+    height: 430px;
+}
+
+.watch-face {
+    position: absolute;
+
+    left: 75px;
+
+    top: 0;
+
+    width: 150px;
+
+    height: 190px;
+
+    border-radius: 45px;
+
+    border: 12px solid #777;
+
+    background: #090909;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+    z-index: 2;
+
+    box-shadow: 0 10px 30px #aaa;
+}
+
+.watch-band {
+    position: absolute;
+
+    left: 92px;
+
+    top: 140px;
+
+    width: 116px;
+
+    height: 290px;
+
+    background: #111;
+
+    border-radius: 55px;
+}
+
+
+/* ================================
+   VISION PRO
+================================ */
+
+.vision-section {
+    min-height: 680px;
+
+    background: #000;
+}
+
+.vision-art {
+    position: absolute;
+
+    bottom: 50px;
+
+    width: 500px;
+
+    height: 250px;
+}
+
+.vision-glass {
+    position: absolute;
+
+    left: 70px;
+
+    top: 40px;
+
+    width: 360px;
+
+    height: 140px;
+
+    border-radius: 70px;
+
+    background:
+        linear-gradient(
+            #eee,
+            #aaa
+        );
+
+    border: 8px solid #555;
+
+    box-shadow: 0 15px 40px #222;
+}
+
+.vision-glass::after {
+    content: "";
+
+    position: absolute;
+
+    left: 145px;
+
+    top: -8px;
+
+    width: 55px;
+
+    height: 140px;
+
+    background: #777;
+
+    opacity: 0.35;
+}
+
+
+/* ================================
+   AIRPODS
+================================ */
+
+.airpods-section {
+    background: white;
+
+    min-height: 680px;
+}
+
+.airpods-art {
+    position: absolute;
+
+    bottom: 30px;
+
+    width: 420px;
+
+    height: 330px;
+}
+
+.airpod {
+    position: absolute;
+
+    top: 20px;
+
+    width: 70px;
+
+    height: 150px;
+
+    background: white;
+
+    border: 2px solid #bbb;
+
+    border-radius: 45px 45px 35px 35px;
+
+    box-shadow: 0 10px 30px #aaa;
+}
+
+.airpod-left {
+    left: 115px;
+
+    transform: rotate(-8deg);
+}
+
+.airpod-right {
+    right: 115px;
+
+    transform: rotate(8deg);
+}
+
+.airpods-case {
+    position: absolute;
+
+    bottom: 0;
+
+    left: 110px;
+
+    width: 200px;
+
+    height: 160px;
+
+    border-radius: 70px 70px 45px 45px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #fff,
+            #ddd
+        );
+
+    border: 2px solid #bbb;
+
+    box-shadow: 0 15px 35px #aaa;
+}
+
+
+/* ================================
+   TRADE IN
+================================ */
+
+.trade-section {
+    min-height: 580px;
+
+    background: #f6f6f6;
+}
+
+.trade-art {
+    position: absolute;
+
+    bottom: 30px;
+
+    width: 560px;
+
+    height: 260px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 35px;
+}
+
+.trade-phone {
+    width: 90px;
+
+    height: 175px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #111,
+            #344c6f
+        );
+
+    border: 5px solid #888;
+
+    transform: rotate(-10deg);
+}
+
+.trade-arrow {
+    font-size: 55px;
+
+    color: #777;
+}
+
+.trade-box {
+    width: 150px;
+
+    height: 150px;
+
+    border-radius: 18px;
+
+    background: white;
+
+    border: 1px solid #ccc;
+
+    box-shadow: 0 12px 35px #bbb;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 58px;
+}
+
+
+/* ================================
+   STORE
+================================ */
+
+.store-section {
+    background: white;
+
+    padding: 90px 7%;
+
+    text-align: center;
+}
+
+.store-section h2 {
+    font-size: 42px;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 45px;
+}
+
+.store-grid {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, 1fr);
+
+    gap: 15px;
+}
+
+.store-grid a {
+    padding: 25px 12px;
+
+    border-radius: 18px;
+
+    background: #f5f5f7;
+
+    font-size: 16px;
+
+    transition: 0.25s;
+}
+
+.store-grid a:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, 0.1);
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    background: #f5f5f7;
+
+    padding: 55px 7% 30px;
+
+    color: #6e6e73;
+}
+
+.footer-container {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 45px;
+}
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    font-size: 13px;
+}
+
+.footer-column h3 {
+    color: #1d1d1f;
+
+    margin-bottom: 4px;
+
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    max-width: 1000px;
+
+    margin: 50px auto 0;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #d2d2d7;
+
+    font-size: 12px;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 850px) {
+
+    .nav-container > a:nth-of-type(n+5) {
+        display: none;
+    }
+
+    .nav-container {
+        padding: 0 18px;
+
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 21px;
+    }
+
+    .iphone-image {
+        width: 95vw;
+    }
+
+    .store-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .mac-art,
+    .pro-mac {
+        transform: scale(0.72);
+
+        transform-origin:
+            bottom center;
+    }
+
+    .ipad-art {
+        transform: scale(0.75)
+            rotate(-4deg);
+
+        transform-origin:
+            bottom center;
+    }
+
+    .trade-art {
+        transform: scale(0.78);
+
+        transform-origin:
+            bottom center;
+    }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 520px) {
+
+    .navbar {
+        height: 48px;
+    }
+
+    .nav-container > a:not(.apple-logo) {
+        display: none;
+    }
+
+    .nav-icon {
+        margin-left: auto;
+    }
+
+    .hero-content {
+        padding-top: 55px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 19px;
+    }
+
+    .hero-links {
+        font-size: 17px;
+
+        gap: 20px;
+    }
+
+    .iphone-image {
+        bottom: 25px;
+    }
+
+    .mac-art,
+    .pro-mac {
+        transform: scale(0.55);
+
+        bottom: -10px;
+    }
+
+    .ipad-art {
+        transform:
+            scale(0.55)
+            rotate(-4deg);
+
+        bottom: 0;
+    }
+
+    .watch-art {
+        transform: scale(0.72);
+
+        bottom: 0;
+    }
+
+    .vision-art {
+        transform: scale(0.65);
+
+        bottom: 20px;
+    }
+
+    .airpods-art {
+        transform: scale(0.70);
+
+        bottom: 0;
+    }
+
+    .trade-art {
+        transform: scale(0.62);
+
+        bottom: 0;
+    }
+
+    .store-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+}
